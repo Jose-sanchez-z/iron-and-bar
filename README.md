@@ -1,1 +1,4 @@
-# iron-and-bar
+```sh
+npm install
+npm run dev
+```

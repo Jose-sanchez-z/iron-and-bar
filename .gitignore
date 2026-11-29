@@ -1,0 +1,6 @@
+node_modules/
+dist/
+backend/database/
+*.log
+.env
+frontend/dev-dist/
